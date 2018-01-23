@@ -12,7 +12,7 @@ Use the correct version that corresponds to your Laravel installation as seen be
 Laravel version | jwt-auth version
 ------------|------------
 `4.*` | `0.3.*` `0.4.*`
-`5.*` | `0.5.*`
+`5.*` && `<5.5` | `0.5.*`
 
 ## Other Notes
 
